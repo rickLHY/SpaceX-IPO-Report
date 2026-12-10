@@ -518,11 +518,248 @@
     "chapter": "02 · 怎麼定價",
     "kind": "statement",
     "statement": "為什麼 IPO 常常在第一天大漲？",
-    "aside": "是為了吸引認購，還是故意折價買市場知名度？"
+    "aside": "四項傳統折價理論＋發行公司目標函數假說，檢驗 SpaceX 首日 +19.22%（135 → 160.95 美元）。"
+  },
+  {
+    "id": "t-underwriter",
+    "title": "1. 承銷商的實務動機：為何壓低發行價？",
+    "chapter": "02 · 怎麼定價",
+    "kind": "paper",
+    "paper": {
+      "cite": "承銷商實務動機",
+      "journal": "傳統理論（一）｜Corporate Finance Ch15",
+      "sample": "包銷承諾（Firm Commitment）承銷制度",
+      "finding": "包銷制下，承銷商有三大動機壓低發行價：確保全數完銷、降低行銷成本，並以折價配售回饋偏好大客戶。",
+      "prediction": "為順利完銷而留定價空間；同時投行收取標準費率，並以折價股份回饋核心機構客戶。"
+    }
+  },
+  {
+    "id": "underwriter-clear",
+    "title": "1-1 完銷壓力成立：承銷當時史上最大包銷發行",
+    "chapter": "02 · 怎麼定價",
+    "kind": "chart",
+    "chart": {
+      "type": "bars",
+      "horizontal": true,
+      "decimals": 2,
+      "labels": [
+        "基礎包銷（5.56 億股）",
+        "超額配售（0.83 億股）",
+        "總募資（6.39 億股）",
+        "淨募資（扣 5.8 億成本）",
+        "前紀錄：Saudi Aramco"
+      ],
+      "series": [
+        {
+          "name": "USD bn",
+          "color": "#ffffff",
+          "values": [
+            75,
+            11.25,
+            86.25,
+            85.68,
+            29.4
+          ]
+        }
+      ],
+      "highlight": [
+        2,
+        3
+      ]
+    },
+    "verdicts": [
+      {
+        "name": "確保完銷",
+        "label": "符合"
+      }
+    ],
+    "aside": "當時史上最大包銷發行，預留定價緩衝合乎實務。\n包銷承諾（Firm Commitment）基礎 555,555,555 股（750 億）加超額配售 83,333,333 股，合計 638,888,888 股。\n以 1.77 兆發行估值募資總額 863 億（淨額 857 億，約 Aramco 的 2.9 倍），確保完銷動機成立。",
+    "source": "單位：USD bn。來源：S01、S02 註1、S04 最終公開說明書、S25；總募資＝638,888,888 × 135 美元（自行計算）。"
+  },
+  {
+    "id": "underwriter-bargain",
+    "title": "1-2 行銷成本與大客戶回饋：定價與配售權皆在 SpaceX",
+    "chapter": "02 · 怎麼定價",
+    "kind": "chart",
+    "chart": {
+      "type": "bars",
+      "horizontal": true,
+      "unit": "%",
+      "decimals": 2,
+      "labels": [
+        "SpaceX 發行成本率",
+        "傳統美國 IPO 下緣",
+        "傳統美國 IPO 上緣"
+      ],
+      "series": [
+        {
+          "name": "直接承銷與發行成本占總募資比例",
+          "color": "#ffffff",
+          "values": [
+            0.67,
+            4,
+            7
+          ]
+        }
+      ],
+      "highlight": [
+        0
+      ]
+    },
+    "verdicts": [
+      {
+        "name": "行銷與回饋 VIP",
+        "label": "不符合"
+      },
+      {
+        "name": "承銷商動機整體",
+        "label": "部分符合"
+      }
+    ],
+    "aside": "「降低行銷成本」與「回饋投行 VIP」均不符合；僅前頁 863 億完銷成立，故整體部分符合。\n發行成本壓至 0.67%（5.8 億，超額配售零手續費，低於 4%–7%），且從始至終未設價格區間、定死 135 美元。\n透過 Robinhood、Fidelity、Schwab、SoFi 保留 20%–30% 予散戶（慣例 5%–10%），定價與配售主導權皆在 SpaceX，非投行討好機構 VIP。",
+    "source": "來源：S02 註1（5.75 億／862.5 億＝0.67%，自行計算）、S04、S19（無價格區間）與美國 IPO 承銷慣例。"
+  },
+  {
+    "id": "t-asymmetry",
+    "title": "2. 估值困難與資訊不對稱：為何需要折價？",
+    "chapter": "02 · 怎麼定價",
+    "kind": "paper",
+    "paper": {
+      "cite": "估值困難與資訊不對稱",
+      "journal": "傳統理論（二）｜Corporate Finance Ch15",
+      "sample": "新股定價不確定性與內外部資訊落差",
+      "finding": "未上市公司缺乏公開市價且資訊不對稱嚴重；規模小、風險高的公司往往需要更深的折價以彌補估值風險。",
+      "prediction": "缺乏上市前估值參考、規模小且營運不透明的公司，折價幅度應較大。"
+    }
+  },
+  {
+    "id": "asymmetry-anchors",
+    "title": "2-1 規模與參考價：非小公司，且已有私募錨點",
+    "chapter": "02 · 怎麼定價",
+    "kind": "chart",
+    "chart": {
+      "type": "bars",
+      "unit": " 兆",
+      "decimals": 2,
+      "labels": [
+        "2025/12 私募要約",
+        "2026/02 併入 xAI",
+        "2026/06 IPO 估值"
+      ],
+      "series": [
+        {
+          "name": "SpaceX 估值演變（USD 兆）",
+          "color": "#ffffff",
+          "values": [
+            0.8,
+            1.25,
+            1.77
+          ]
+        }
+      ],
+      "highlight": [
+        2
+      ]
+    },
+    "verdicts": [
+      {
+        "name": "規模與參考價",
+        "label": "不符合"
+      }
+    ],
+    "aside": "IPO 估值 1.77 兆美元（全球前 7），並非小型高風險公司。\n上市前私募要約收購活躍：2025/12 估值 8,000 億、2026/02 合併 xAI 達 1.25 兆，已提供明確的上市前價格錨點。",
+    "source": "單位：USD 兆。來源：私募要約與 xAI 合併估值依公開市場報導及 S02 Note 1；IPO 估值依 S04、S24。"
+  },
+  {
+    "id": "asymmetry-scope",
+    "title": "2-2 跨界無可比同業：高度資訊不對稱與估值分歧",
+    "chapter": "02 · 怎麼定價",
+    "kind": "chart",
+    "chart": {
+      "type": "network",
+      "nodes": [
+        {
+          "id": "sx",
+          "label": "SpaceX",
+          "sub": "無可比上市同業",
+          "x": 0.5,
+          "y": 0.5,
+          "r": 76,
+          "color": "#ffffff"
+        },
+        {
+          "id": "sp",
+          "label": "Starship",
+          "sub": "火箭發射",
+          "x": 0.15,
+          "y": 0.21,
+          "r": 72,
+          "color": "#6c727b"
+        },
+        {
+          "id": "sl",
+          "label": "Starlink",
+          "sub": "衛星通訊",
+          "x": 0.15,
+          "y": 0.79,
+          "r": 72,
+          "color": "#5aa9ff"
+        },
+        {
+          "id": "xai",
+          "label": "xAI＋X",
+          "sub": "2026/02 併入",
+          "x": 0.85,
+          "y": 0.21,
+          "r": 72,
+          "color": "#ffffff"
+        },
+        {
+          "id": "cur",
+          "label": "Cursor",
+          "sub": "2026/04 選擇權",
+          "x": 0.85,
+          "y": 0.79,
+          "r": 72,
+          "color": "#f0b44c"
+        }
+      ],
+      "edges": [
+        {
+          "from": "sp",
+          "to": "sx",
+          "label": "Space"
+        },
+        {
+          "from": "sl",
+          "to": "sx",
+          "label": "Connectivity"
+        },
+        {
+          "from": "xai",
+          "to": "sx",
+          "label": "AI 模型"
+        },
+        {
+          "from": "cur",
+          "to": "sx",
+          "label": "AI 應用",
+          "dashed": true
+        }
+      ]
+    },
+    "verdicts": [
+      {
+        "name": "估值困難與資訊不對稱",
+        "label": "部分符合"
+      }
+    ],
+    "aside": "業務組合史無前例，揭露期短造成高度資訊不對稱。\n火箭／Starship、Starlink、2026/02 併入 xAI（含 X）與 4 月 Cursor 選擇權並存，缺乏可比上市同業。\n5/20 初始 S-1 才首度揭露完整合併財報（Q1 資本支出 76% 投 AI）；上市後大漲再回撤 −48.78%，亦反映估值落差。",
+    "source": "來源：S02 Note 1（xAI 合併）、S04（MD&A 資本支出、Cursor 選擇權）、S07 初始 S-1（2026/5/20）、S08（最大回撤 −48.78%）。"
   },
   {
     "id": "p-rock",
-    "title": "Rock：贏家詛咒",
+    "title": "3. Rock：贏家詛咒",
     "chapter": "02 · 怎麼定價",
     "kind": "paper",
     "paper": {
@@ -530,12 +767,12 @@
       "journal": "Journal of Financial Economics 15(1–2)",
       "sample": "理論模型（假設固定價格發行）",
       "finding": "資訊較少的投資人容易買到冷門發行，因此需要折價吸引。",
-      "prediction": "首日收盤高於發行價。"
+      "prediction": "固定價格發行且散戶廣泛參與時，首日收盤高於發行價。"
     }
   },
   {
     "id": "first-day",
-    "title": "首日報酬 +19.22%：和歷史平均比較",
+    "title": "3-1 首日報酬 +19.22%：和歷史平均比較",
     "chapter": "02 · 怎麼定價",
     "kind": "chart",
     "chart": {
@@ -575,12 +812,80 @@
         "label": "方向一致"
       }
     ],
-    "aside": "首日 +19.22%，方向與 Rock 一致。\n單一案例無法證明折價來自贏家詛咒（亦可能源於創造市場知名度、降低發行失敗風險或首日情緒追捧）。",
+    "aside": "固定價 135 美元＋高散戶比例（20%–30%），罕見貼合 Rock 前提。\n首日上漲 +19.22%（135 → 160.95 美元），方向與模型一致。\n但單一獲約 4 倍超額認購的明星 IPO，無法證明逆向選擇為唯一主因（亦可能源於知名度或市場情緒）。",
     "source": "歷史平均：Loughran & Ritter（2004）；SpaceX：S04 發行價、S08 首日收盤。"
   },
   {
+    "id": "p-bookbuilding",
+    "title": "4. Benveniste & Spindt：詢價圈購與資訊揭示報酬",
+    "chapter": "02 · 怎麼定價",
+    "kind": "paper",
+    "paper": {
+      "cite": "Benveniste & Spindt（1989）；Hanley（1993）",
+      "journal": "J. Financial Economics 24(2)；34(2)",
+      "sample": "理論模型（詢價圈購）；美國 IPO 實證",
+      "finding": "承銷商透過初步價格區間與路演收集機構真實估值，僅部分上修定價，並以折價配售作為資訊揭示報酬。",
+      "prediction": "先設初步價格區間並依機構需求調整定價；上修幅度愈大，首日漲幅愈高。"
+    },
+    "chart": {
+      "type": "flow",
+      "caption": "傳統詢價圈購（Bookbuilding）以折價配售換取機構投資人揭露真實估值",
+      "steps": [
+        {
+          "label": "設價格區間",
+          "sub": "初步公開說明書提出參考價格區間"
+        },
+        {
+          "label": "路演詢價",
+          "sub": "收集機構投資人對估值的真實出價"
+        },
+        {
+          "label": "部分調整",
+          "sub": "微幅上修定價，以折價配售作為資訊報酬"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fixed-price",
+    "title": "4-1 跳過詢價區間：單一固定價 135 美元",
+    "chapter": "02 · 怎麼定價",
+    "kind": "chart",
+    "chart": {
+      "type": "bars",
+      "decimals": 2,
+      "labels": [
+        "6/3 預告價（S-1/A）",
+        "6/11 最終發行價",
+        "6/12 首日收盤"
+      ],
+      "series": [
+        {
+          "name": "USD／股",
+          "color": "#ffffff",
+          "values": [
+            135,
+            135,
+            160.95
+          ]
+        }
+      ],
+      "highlight": [
+        2
+      ]
+    },
+    "verdicts": [
+      {
+        "name": "詢價圈購",
+        "label": "不符合／反例"
+      }
+    ],
+    "aside": "直接宣告單一固定價 135 美元，成為傳統詢價圈購的反例。\n2026/6/3 S-1/A 跳過初步價格區間，採 take-it-or-leave-it 定價，繞過價格發現機制（亦使 Hanley 部分調整無法直接檢驗）。\n同時將約 20%–30% 配售給散戶，而非以折價配售交換機構需求資訊。",
+    "source": "來源：S19 S-1/A（2026/6/3）封面預告每股 135 美元（無價格區間）；S20 定價 FWP（2026/6/11）；S08 首日收盤。"
+  },
+  {
     "id": "p-lr04",
-    "title": "Loughran & Ritter：發行公司目標函數改變假說",
+    "title": "5. Loughran & Ritter：發行公司目標函數改變假說",
     "chapter": "02 · 怎麼定價",
     "kind": "paper",
     "paper": {
@@ -622,7 +927,7 @@
   },
   {
     "id": "left-on-table",
-    "title": "首日成功的代價：潛在差額估算",
+    "title": "5-1 首日成功的代價：潛在差額估算",
     "chapter": "02 · 怎麼定價",
     "kind": "chart",
     "chart": {
@@ -658,11 +963,44 @@
   },
   {
     "id": "takeaway-2",
-    "title": "第 02 章小結",
+    "title": "第 02 章小結：五項定價理論總檢驗",
     "chapter": "02 · 怎麼定價",
-    "kind": "statement",
-    "statement": "固定價格發行，首日上漲 19%。",
-    "aside": "Rock 方向一致；潛在差額約 165.8 億美元（發行成本的 29 倍），換取募資成功與市場知名度。"
+    "kind": "table",
+    "dense": true,
+    "subtitle": "固定價 135 美元、首日 +19.22%：傳統投行理論解釋力有限，公司主動權衡最貼合，但單案仍交織情緒與供需。",
+    "columns": [
+      "理論／假說",
+      "SpaceX 核心證據",
+      "判定"
+    ],
+    "rows": [
+      [
+        "1. 承銷商實務動機",
+        "包銷 863 億完銷成立；但費率 0.67%、無價格區間、散戶 20%–30%，定價配售權在公司",
+        "部分符合"
+      ],
+      [
+        "2. 估值困難與資訊不對稱",
+        "1.77 兆非小公司且有 8,000 億／1.25 兆錨點；併 xAI／Cursor 無同業、5/20 首揭財報",
+        "部分符合"
+      ],
+      [
+        "3. 贏家詛咒（Rock）",
+        "固定價 135 美元＋高散戶比例貼合前提且首日 +19.22%；單案 4 倍超購難證為主因",
+        "方向一致"
+      ],
+      [
+        "4. 詢價圈購（Benveniste & Spindt）",
+        "6/3 S-1/A 定死單一價 135 美元、無價格區間（Hanley 無法檢驗），大幅配售散戶",
+        "不符合／反例"
+      ],
+      [
+        "5. 目標函數改變（Loughran & Ritter）",
+        "潛在折價 165.8 億美元為直接成本 5.8 億的 29 倍，換取 857 億募資成功與知名度",
+        "符合"
+      ]
+    ],
+    "source": "綜合對照 SpaceX 申報文件（S01、S02、S04、S07、S19、S20）與市場資料（S08、S24、S25）。"
   },
   {
     "id": "q3",
